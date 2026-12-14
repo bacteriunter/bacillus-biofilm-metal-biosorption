@@ -81,3 +81,50 @@ Thumbs.db
 # Windows metadata and local script backups
 *:Zone.Identifier
 *.py.bak
+
+# ============================================================
+# Manuscript revision - Version 1.1.0
+# ============================================================
+
+# Reviewer 1 and Reviewer 2 functional outputs
+!/results/functional/revision1/
+!/results/functional/revision1/**
+!/results/functional/revision2/
+!/results/functional/revision2/**
+
+# Preserve large intermediate alignments locally
+/results/functional/revision1/**/all_hits.tsv
+/results/functional/revision1/**/filtered_hits.tsv
+
+# Preserve UniProt API snapshots locally
+/results/functional/revision2/comment05/uniprot_json/
+
+# Reviewer 1 and Reviewer 2 statistical outputs
+!/results/statistics/revision1/
+!/results/statistics/revision1/**
+!/results/statistics/revision2/
+!/results/statistics/revision2/**
+
+# Supplementary figures
+!/results/figures/revision1/
+!/results/figures/revision1/**
+
+# Taxonomic audit: derived results only
+!/results/taxonomy/
+/results/taxonomy/*
+!/results/taxonomy/revision1/
+/results/taxonomy/revision1/*
+!/results/taxonomy/revision1/*.tsv
+!/results/taxonomy/revision1/*.json
+
+
+# Final supplementary material
+!/results/supplementary/
+!/results/supplementary/**
+
+# Original supplementary files retained locally
+/results/supplementary/TS7_functional_cohort_638.tsv
+/results/supplementary/TS10_complementary.tsv
+
+# Exclude Windows metadata
+*:Zone.Identifier

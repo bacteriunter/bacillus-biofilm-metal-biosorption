@@ -1,0 +1,124 @@
+species	n_genomes	markers_evaluated	variable_markers	invariant_markers	category
+Bacillus aerius	2	53	1	52	Multiple genomes with variation
+Bacillus aerolatus	1	53	0	53	Single genome
+Bacillus aerophilus	3	53	1	52	Multiple genomes with variation
+Bacillus albus	16	53	9	44	Multiple genomes with variation
+Bacillus alkalisoli	1	53	0	53	Single genome
+Bacillus altitudinis	18	53	1	52	Multiple genomes with variation
+Bacillus amyloliquefaciens	8	53	0	53	Multiple genomes without variation
+Bacillus andreraoultii	1	53	0	53	Single genome
+Bacillus anthracis	1	53	0	53	Single genome
+Bacillus aquiflavi	1	53	0	53	Single genome
+Bacillus arachidis	1	53	0	53	Single genome
+Bacillus atrophaeus	14	53	4	49	Multiple genomes with variation
+Bacillus australimaris	2	53	0	53	Multiple genomes without variation
+Bacillus ayatagriensis	2	53	0	53	Multiple genomes without variation
+Bacillus basilensis	4	53	3	50	Multiple genomes with variation
+Bacillus bingmayongensis	3	53	1	52	Multiple genomes with variation
+Bacillus bombysepticus	15	53	7	46	Multiple genomes with variation
+Bacillus bruguierae	1	53	0	53	Single genome
+Bacillus cabrialesii	4	53	1	52	Multiple genomes with variation
+Bacillus canaveralius	3	53	6	47	Multiple genomes with variation
+Bacillus capparidis	1	53	0	53	Single genome
+Bacillus carboniphilus	1	53	0	53	Single genome
+Bacillus cereus	14	53	9	44	Multiple genomes with variation
+Bacillus changyiensis	1	53	0	53	Single genome
+Bacillus chungangensis	1	53	0	53	Single genome
+Bacillus cihuensis	1	53	0	53	Single genome
+Bacillus clarus	1	53	0	53	Single genome
+Bacillus coahuilensis	1	53	0	53	Single genome
+Bacillus coreaensis	1	53	0	53	Single genome
+Bacillus crepusculi	1	53	0	53	Single genome
+Bacillus cytotoxicus	8	53	9	44	Multiple genomes with variation
+Bacillus ectoiniformans	1	53	0	53	Single genome
+Bacillus fonticola	1	53	0	53	Single genome
+Bacillus fungorum	2	53	3	50	Multiple genomes with variation
+Bacillus gaemokensis	1	53	0	53	Single genome
+Bacillus glycinifermentans	6	53	0	53	Multiple genomes without variation
+Bacillus gobiensis	5	53	1	52	Multiple genomes with variation
+Bacillus haikouensis	1	53	0	53	Single genome
+Bacillus haimaensis	1	53	0	53	Single genome
+Bacillus halotolerans	18	53	3	50	Multiple genomes with variation
+Bacillus haynesii	18	53	4	49	Multiple genomes with variation
+Bacillus hominis	12	53	11	42	Multiple genomes with variation
+Bacillus inaquosorum	16	53	7	46	Multiple genomes with variation
+Bacillus infantis	18	53	24	29	Multiple genomes with variation
+Bacillus jepli	1	53	0	53	Single genome
+Bacillus kalamii	1	53	0	53	Single genome
+Bacillus kandeliae	1	53	0	53	Single genome
+Bacillus licheniformis	11	53	0	53	Multiple genomes without variation
+Bacillus litorisediminis	2	53	4	49	Multiple genomes with variation
+Bacillus lumedeiriae	1	53	0	53	Single genome
+Bacillus luti	12	53	11	42	Multiple genomes with variation
+Bacillus manliponensis	1	53	0	53	Single genome
+Bacillus maqinnsis	1	53	0	53	Single genome
+Bacillus marasmi	1	53	0	53	Single genome
+Bacillus marinisedimentorum	1	53	0	53	Single genome
+Bacillus massiliglaciei	1	53	0	53	Single genome
+Bacillus massiliigorillae	1	53	0	53	Single genome
+Bacillus massilinigeriensis	2	53	7	46	Multiple genomes with variation
+Bacillus mesophilum	1	53	0	53	Single genome
+Bacillus mesophilus	1	53	0	53	Single genome
+Bacillus methanolicus	2	53	8	45	Multiple genomes with variation
+Bacillus mobilis	14	53	12	41	Multiple genomes with variation
+Bacillus mojavensis	18	53	2	51	Multiple genomes with variation
+Bacillus multifaciens	1	53	0	53	Single genome
+Bacillus mycoides	17	53	11	42	Multiple genomes with variation
+Bacillus ndiopicus	1	53	0	53	Single genome
+Bacillus nitratireducens	9	53	5	48	Multiple genomes with variation
+Bacillus nitroreducens	1	53	0	53	Single genome
+Bacillus norwichensis	1	53	0	53	Single genome
+Bacillus oleivorans	1	53	0	53	Single genome
+Bacillus pacificus	14	53	8	45	Multiple genomes with variation
+Bacillus paralicheniformis	10	53	1	52	Multiple genomes with variation
+Bacillus paramobilis	8	53	4	49	Multiple genomes with variation
+Bacillus paramycoides	18	53	12	41	Multiple genomes with variation
+Bacillus paranthracis	10	53	11	42	Multiple genomes with variation
+Bacillus pfraonensis	1	53	0	53	Single genome
+Bacillus pinisoli	1	53	0	53	Single genome
+Bacillus piscicola	1	53	0	53	Single genome
+Bacillus pretiosus	9	53	11	42	Multiple genomes with variation
+Bacillus proteolyticus	5	53	3	50	Multiple genomes with variation
+Bacillus pseudomycoides	17	53	4	49	Multiple genomes with variation
+Bacillus pumilus	14	53	0	53	Multiple genomes without variation
+Bacillus rhizoplanae	2	53	2	51	Multiple genomes with variation
+Bacillus rugosus	1	53	0	53	Single genome
+Bacillus safensis	19	53	2	51	Multiple genomes with variation
+Bacillus salacetis	2	53	7	46	Multiple genomes with variation
+Bacillus salinus	1	53	0	53	Single genome
+Bacillus salipaludis	5	53	15	38	Multiple genomes with variation
+Bacillus salitolerans	1	53	0	53	Single genome
+Bacillus sanguinis	1	53	0	53	Single genome
+Bacillus seohaeanensis	1	53	0	53	Single genome
+Bacillus shivajii	1	53	0	53	Single genome
+Bacillus siamensis	2	53	1	52	Multiple genomes with variation
+Bacillus smithii	15	53	14	39	Multiple genomes with variation
+Bacillus solimangrovi	1	53	0	53	Single genome
+Bacillus solitudinis	1	53	0	53	Single genome
+Bacillus songklensis	1	53	0	53	Single genome
+Bacillus sonorensis	12	53	2	51	Multiple genomes with variation
+Bacillus spizizenii	16	53	2	51	Multiple genomes with variation
+Bacillus spongiae	1	53	0	53	Single genome
+Bacillus spongicola	1	53	0	53	Single genome
+Bacillus stercoris	9	53	3	50	Multiple genomes with variation
+Bacillus stratosphericus	4	53	3	50	Multiple genomes with variation
+Bacillus suaedaesalsae	1	53	0	53	Single genome
+Bacillus subtilis	2	53	0	53	Multiple genomes without variation
+Bacillus swezeyi	3	53	1	52	Multiple genomes with variation
+Bacillus taeanensis	1	53	0	53	Single genome
+Bacillus tequilensis	1	53	0	53	Single genome
+Bacillus testis	1	53	0	53	Single genome
+Bacillus thermotolerans	3	53	3	50	Multiple genomes with variation
+Bacillus thuringiensis	9	53	7	46	Multiple genomes with variation
+Bacillus timonensis	2	53	7	46	Multiple genomes with variation
+Bacillus toyonensis	19	53	8	45	Multiple genomes with variation
+Bacillus tropicus	12	53	7	46	Multiple genomes with variation
+Bacillus tuaregi	1	53	0	53	Single genome
+Bacillus vallismortis	4	53	3	50	Multiple genomes with variation
+Bacillus velezensis	11	53	1	52	Multiple genomes with variation
+Bacillus wiedmannii	19	53	12	41	Multiple genomes with variation
+Bacillus xiamenensis	1	53	0	53	Single genome
+Bacillus xiapuensis	1	53	0	53	Single genome
+Bacillus yapensis	1	53	0	53	Single genome
+Bacillus yunxiaonensis	1	53	0	53	Single genome
+Bacillus zhangzhouensis	4	53	0	53	Multiple genomes without variation

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its analytical datasets, please cite this repository."
+title: "Comparative genomics of extracellular matrix and metal homeostasis systems in Bacillus: Relevance to metal bioremediation"
+type: software
+authors:
+  - family-names: "Delgado-González"
+    given-names: "Cristián R."
+version: "1.1.0"
+repository-code: "https://github.com/bacteriunter/bacillus-biofilm-metal-biosorption"
+license: MIT
+keywords:
+  - Bacillus
+  - comparative genomics
+  - extracellular matrix
+  - biofilms
+  - metal homeostasis
+  - metal bioremediation
+  - reproducibility

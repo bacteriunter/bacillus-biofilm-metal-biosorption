@@ -1,0 +1,18 @@
+{
+  "original_species": 123,
+  "original_genomes": 638,
+  "species_requiring_review": 0,
+  "potential_species_merge_groups": 0,
+  "original_names_in_merge_groups": 0,
+  "genomes_in_merge_groups": 0,
+  "status_summary": [
+    {
+      "status": "UNCHANGED",
+      "original_species": 123,
+      "genomes": 638
+    }
+  ],
+  "original_assignments_modified": false,
+  "taxonomy_source": "NCBI Taxonomy taxdump",
+  "status": "PASS"
+}

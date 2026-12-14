@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "genomes": 638,
+  "species": 123,
+  "labels": 53,
+  "variable_labels": 44,
+  "species_with_2plus_genomes": 62,
+  "single_genome_species": 61,
+  "method": "Genome-count-weighted binary variance decomposition: p(1-p) = weighted within-species p_s(1-p_s) + weighted between-species (p_s-p)^2.",
+  "caution": "Descriptive sample partition, not phylogenetic control, statistical significance, validated orthology, or phenotype prediction.",
+  "inputs": {
+    "data/processed/functional_cohort_638.tsv": "651d9c3ef73f4429fa03587979735901b402e87f741f15eaa8536894808d1056",
+    "results/functional/revision1/identity30/gene_presence.tsv": "072cdad043c1b1423b0d5ae777bcc2de6011db520fefa25e05440b77389c8f2e"
+  },
+  "outputs": {
+    "gene_variance_partition.tsv": "80aefaff6573dfb212a5ca3343913c6469508b4a5ea6e4a4b06ae92cb06083f9",
+    "species_gene_detection.tsv": "35bdc642ea4ef3dae3f49f5a4ef80495e520cdd5743bfadfe2e6509b42834887"
+  }
+}

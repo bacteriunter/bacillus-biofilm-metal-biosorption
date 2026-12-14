@@ -1,0 +1,47 @@
+Metric	Original	Identity_30	Identity_50
+Minimum sequence identity (%)	0.0000	30.0000	50.0000
+Genomes	638.0000	638.0000	638.0000
+Species	123.0000	123.0000	123.0000
+Reference sequences	99.0000	99.0000	99.0000
+Functional markers	53.0000	53.0000	53.0000
+Filtered annotated hits	269658.0000	120749.0000	47299.0000
+Retained annotated hits (%)	100.0000	44.7786	17.5404
+Genome-marker detections	25997.0000	25181.0000	19755.0000
+Retained genome-marker detections (%)	100.0000	96.8612	75.9895
+Universal markers	12.0000	9.0000	3.0000
+Variable markers	41.0000	44.0000	50.0000
+Undetected markers	0.0000	0.0000	0.0000
+Median marker prevalence (%)	84.7962	84.6395	43.8871
+Median between-species variance fraction (%)	90.1490	88.5334	97.9390
+Median within-species variance fraction (%)	9.8510	11.4666	2.0610
+Total marker pairs	420.0000	420.0000	420.0000
+Globally testable pairs	189.0000	224.0000	377.0000
+Significant global associations	87.0000	116.0000	268.0000
+Significant global associations among testable pairs (%)	46.0317	51.7857	71.0875
+Species-conditioned testable pairs	78.0000	93.0000	100.0000
+Significant species-conditioned associations	0.0000	0.0000	0.0000
+Monte Carlo simulations	9999.0000	9999.0000	9999.0000
+Biofilm regulation: median prevalence (%)	97.1787	95.2978	56.1129
+Biofilm regulation: variable markers	7.0000	8.0000	8.0000
+Biofilm regulation: median between-species variance (%)	98.3914	96.7472	98.6201
+Biofilm regulation: median within-species variance (%)	1.6086	3.2528	1.3799
+Cell wall polymers: median prevalence (%)	84.7962	84.6395	55.1724
+Cell wall polymers: variable markers	7.0000	8.0000	9.0000
+Cell wall polymers: median between-species variance (%)	87.6901	90.2675	98.8518
+Cell wall polymers: median within-species variance (%)	12.3099	9.7325	1.1482
+EPS matrix: median prevalence (%)	66.6144	63.3229	40.1254
+EPS matrix: variable markers	13.0000	13.0000	13.0000
+EPS matrix: median between-species variance (%)	72.7034	80.1307	100.0000
+EPS matrix: median within-species variance (%)	27.2966	19.8693	0.0000
+Metal homeostasis: median prevalence (%)	99.9216	99.7649	84.0909
+Metal homeostasis: variable markers	7.0000	8.0000	13.0000
+Metal homeostasis: median between-species variance (%)	91.0068	89.3332	92.6133
+Metal homeostasis: median within-species variance (%)	8.9932	10.6668	7.3867
+Poly-gamma-glutamate: median prevalence (%)	60.3449	55.4075	40.6740
+Poly-gamma-glutamate: variable markers	3.0000	3.0000	3.0000
+Poly-gamma-glutamate: median between-species variance (%)	98.1810	98.1810	98.1810
+Poly-gamma-glutamate: median within-species variance (%)	1.8190	1.8190	1.8190
+Protein matrix: median prevalence (%)	63.2445	63.2445	39.8903
+Protein matrix: variable markers	4.0000	4.0000	4.0000
+Protein matrix: median between-species variance (%)	94.7258	94.7258	99.2883
+Protein matrix: median within-species variance (%)	5.2742	5.2742	0.7117

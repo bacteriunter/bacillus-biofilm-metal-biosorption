@@ -1,0 +1,421 @@
+marker_matrix	marker_metal	informative_species_recalculated	genomes_in_informative_species	informative_genome_percentage	informative_species_names
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::arsB	3	43	6.739811912225705	Bacillus halotolerans; Bacillus inaquosorum; Bacillus stercoris
+eps_matrix::epsC	metal_homeostasis_not_biosorption::arsB	1	15	2.3510971786833856	Bacillus smithii
+protein_matrix::tasA	metal_homeostasis_not_biosorption::arsR	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsO	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsE	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::arsR	8	116	18.181818181818183	Bacillus atrophaeus; Bacillus inaquosorum; Bacillus infantis; Bacillus mojavensis; Bacillus paramycoides; Bacillus safensis; Bacillus stercoris; Bacillus stratosphericus
+eps_matrix::epsM	metal_homeostasis_not_biosorption::arsR	4	67	10.501567398119123	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus paramycoides
+eps_matrix::epsN	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsL	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsM	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsM	metal_homeostasis_not_biosorption::arsB	1	15	2.3510971786833856	Bacillus smithii
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::arsR	1	18	2.8213166144200628	Bacillus infantis
+protein_matrix::sipW	metal_homeostasis_not_biosorption::arsR	2	35	5.4858934169279	Bacillus infantis; Bacillus pseudomycoides
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::arsR	1	18	2.8213166144200628	Bacillus infantis
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::arsR	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::arsR	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::arsR	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsF	metal_homeostasis_not_biosorption::arsR	4	63	9.87460815047022	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus pacificus
+eps_matrix::epsN	metal_homeostasis_not_biosorption::arsR	5	81	12.695924764890282	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus pacificus; Bacillus paramycoides
+eps_matrix::epsN	metal_homeostasis_not_biosorption::mntH	2	21	3.29153605015674	Bacillus canaveralius; Bacillus infantis
+eps_matrix::epsC	metal_homeostasis_not_biosorption::arsR	6	93	14.576802507836991	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus pacificus; Bacillus paramycoides; Bacillus sonorensis
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::arsB	2	17	2.664576802507837	Bacillus salacetis; Bacillus smithii
+protein_matrix::sipW	metal_homeostasis_not_biosorption::arsB	3	21	3.29153605015674	Bacillus massilinigeriensis; Bacillus pseudomycoides; Bacillus salacetis
+eps_matrix::epsL	metal_homeostasis_not_biosorption::arsB	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsL	metal_homeostasis_not_biosorption::arsR	2	32	5.015673981191223	Bacillus infantis; Bacillus pacificus
+eps_matrix::epsK	metal_homeostasis_not_biosorption::arsR	2	32	5.015673981191223	Bacillus atrophaeus; Bacillus infantis
+eps_matrix::epsD	metal_homeostasis_not_biosorption::arsR	3	46	7.210031347962382	Bacillus mobilis; Bacillus pacificus; Bacillus paramycoides
+eps_matrix::epsH	metal_homeostasis_not_biosorption::arsR	5	81	12.695924764890282	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus pacificus; Bacillus paramycoides
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::arsR	4	67	10.501567398119123	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus paramycoides
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::arsR	4	67	10.501567398119123	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus paramycoides
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::arsR	4	67	10.501567398119123	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus paramycoides
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::czcD	2	34	5.329153605015674	Bacillus halotolerans; Bacillus inaquosorum
+eps_matrix::epsC	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsC	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsD	metal_homeostasis_not_biosorption::arsB	1	2	0.31347962382445144	Bacillus massilinigeriensis
+eps_matrix::epsE	metal_homeostasis_not_biosorption::arsB	2	17	2.664576802507837	Bacillus massilinigeriensis; Bacillus smithii
+eps_matrix::epsE	metal_homeostasis_not_biosorption::arsR	4	67	10.501567398119123	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus paramycoides
+eps_matrix::epsE	metal_homeostasis_not_biosorption::mntH	2	21	3.29153605015674	Bacillus canaveralius; Bacillus infantis
+eps_matrix::epsF	metal_homeostasis_not_biosorption::arsB	3	19	2.9780564263322886	Bacillus massilinigeriensis; Bacillus salacetis; Bacillus smithii
+eps_matrix::epsF	metal_homeostasis_not_biosorption::mntH	2	21	3.29153605015674	Bacillus canaveralius; Bacillus infantis
+eps_matrix::epsF	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsG	metal_homeostasis_not_biosorption::arsB	1	2	0.31347962382445144	Bacillus salacetis
+eps_matrix::epsG	metal_homeostasis_not_biosorption::arsR	4	67	10.501567398119123	Bacillus infantis; Bacillus mobilis; Bacillus mycoides; Bacillus paramycoides
+eps_matrix::epsG	metal_homeostasis_not_biosorption::mntH	2	21	3.29153605015674	Bacillus canaveralius; Bacillus infantis
+eps_matrix::epsH	metal_homeostasis_not_biosorption::arsB	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsH	metal_homeostasis_not_biosorption::mntH	2	21	3.29153605015674	Bacillus canaveralius; Bacillus infantis
+eps_matrix::epsH	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::arsB	2	17	2.664576802507837	Bacillus massilinigeriensis; Bacillus smithii
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsK	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsL	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+eps_matrix::epsM	metal_homeostasis_not_biosorption::mntR	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsN	metal_homeostasis_not_biosorption::arsB	1	15	2.3510971786833856	Bacillus smithii
+eps_matrix::epsO	metal_homeostasis_not_biosorption::arsB	1	15	2.3510971786833856	Bacillus smithii
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::arsB	3	35	5.4858934169279	Bacillus inaquosorum; Bacillus pseudomycoides; Bacillus salacetis
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::arsR	4	65	10.18808777429467	Bacillus inaquosorum; Bacillus infantis; Bacillus pacificus; Bacillus pseudomycoides
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::czcD	1	16	2.5078369905956115	Bacillus inaquosorum
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::arsB	1	16	2.5078369905956115	Bacillus inaquosorum
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::arsR	2	34	5.329153605015674	Bacillus inaquosorum; Bacillus infantis
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::czcD	1	16	2.5078369905956115	Bacillus inaquosorum
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+protein_matrix::bslA	metal_homeostasis_not_biosorption::arsR	1	4	0.6269592476489029	Bacillus stratosphericus
+protein_matrix::sipW	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+protein_matrix::tapA	metal_homeostasis_not_biosorption::arsB	1	16	2.5078369905956115	Bacillus inaquosorum
+protein_matrix::tapA	metal_homeostasis_not_biosorption::arsR	1	16	2.5078369905956115	Bacillus inaquosorum
+protein_matrix::tapA	metal_homeostasis_not_biosorption::czcD	1	16	2.5078369905956115	Bacillus inaquosorum
+protein_matrix::tasA	metal_homeostasis_not_biosorption::mntH	1	18	2.8213166144200628	Bacillus infantis
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::arsR	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::dltA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::dltB	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::dltC	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::dltD	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::tagA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::tagB	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::tagD	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::tagF	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::arsR	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+cell_wall_polymers::tagO	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsC	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsD	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsE	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsF	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsG	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsH	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::arsR	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsI	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsJ	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsK	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsL	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsM	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsN	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::arsR	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+eps_matrix::epsO	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+poly_gamma_glutamate::capA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+poly_gamma_glutamate::capB	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+poly_gamma_glutamate::capC	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::arsR	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+poly_gamma_glutamate::pgsA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+protein_matrix::bslA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+protein_matrix::sipW	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::mntH	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+protein_matrix::tapA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::arsB	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::arsC	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::cadA	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::copA	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::copZ	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::csoR	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::czcD	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::fur	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::mntR	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::znuA	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::znuB	0	0	0.0	
+protein_matrix::tasA	metal_homeostasis_not_biosorption::znuC	0	0	0.0	

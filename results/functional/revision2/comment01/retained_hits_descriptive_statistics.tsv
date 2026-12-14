@@ -1,0 +1,7 @@
+Statistic	Percentage identity (%)	Query coverage (%)	E-value
+Number of retained hits	269658	269658	269658
+Minimum	17.8000	70.0000	0.0000e+00
+First quartile (Q1)	24.4000	91.8000	2.5040e-62
+Median	29.3000	96.9000	2.1105e-24
+Third quartile (Q3)	33.0000	98.4000	3.9990e-18
+Maximum	100.0000	100.0000	9.9560e-06

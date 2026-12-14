@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "genomes": 638,
+  "species": 123,
+  "gene_group_labels": 53,
+  "universal_labels": 9,
+  "variable_labels": 44,
+  "undetected_labels": 0,
+  "species_with_at_least_two_genomes": 62,
+  "single_genome_species": 61,
+  "interpretation": "Descriptive candidate homolog detection; not validated orthology, phenotype or biosorption. Species with one genome do not support within-species variability assessment.",
+  "inputs": {
+    "data/processed/functional_cohort_638.tsv": "651d9c3ef73f4429fa03587979735901b402e87f741f15eaa8536894808d1056",
+    "results/functional/revision1/identity30/gene_presence.tsv": "072cdad043c1b1423b0d5ae777bcc2de6011db520fefa25e05440b77389c8f2e"
+  },
+  "outputs": {
+    "gene_global_prevalence.tsv": "79301edd506e7758d6b2197dc5d01b530d614a545a167a6dddd010f34ab65a0f",
+    "species_gene_prevalence.tsv": "f5f890df935cf81174be1ff05cd6dcebc06ec5afe023923dbf86cbf2d17117cb",
+    "species_variability_summary.tsv": "3d621f30dc670340d2f01a339284ea46b1681611061dd5ab104e500c23c196cd"
+  }
+}

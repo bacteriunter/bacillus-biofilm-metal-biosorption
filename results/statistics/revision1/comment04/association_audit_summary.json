@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "total_pairs": 420,
+  "globally_testable": 189,
+  "globally_non_testable": 231,
+  "conditionally_testable": 78,
+  "conditionally_non_testable": 342,
+  "testable_in_both_analyses": 78,
+  "testable_only_globally": 111,
+  "testable_in_neither_analysis": 231,
+  "globally_significant": 87,
+  "globally_significant_and_conditionally_testable": 57,
+  "globally_significant_but_conditionally_non_testable": 30,
+  "conditionally_significant": 0,
+  "global_testability_reasons": {
+    "Both markers variable": 189,
+    "Metal marker invariant": 189,
+    "Matrix marker invariant": 21,
+    "Both markers invariant": 21
+  },
+  "conditional_testability_reasons": {
+    "At least one globally invariant marker": 231,
+    "No species with variation in both markers": 111,
+    "At least one informative species": 78
+  },
+  "informative_species_min": 1,
+  "informative_species_median": 1.0,
+  "informative_species_max": 8,
+  "pairs_with_one_informative_species": 48,
+  "informative_species_distribution": {
+    "1": 48,
+    "2": 13,
+    "3": 5,
+    "4": 8,
+    "5": 2,
+    "6": 1,
+    "8": 1
+  },
+  "exact_odds_ratios_available": 189,
+  "exact_odds_ratios_zero": 36,
+  "exact_odds_ratios_infinite": 13,
+  "exact_confidence_intervals_available": 189,
+  "confidence_intervals_with_infinite_upper_bound": 13,
+  "confidence_intervals_with_zero_lower_bound": 36,
+  "conditional_difference_min": -2.5,
+  "conditional_difference_max": 3.430555555555557,
+  "conditional_absolute_difference_median": 0.5
+}

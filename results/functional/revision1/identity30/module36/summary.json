@@ -1,0 +1,15 @@
+{
+  "genomes": 638,
+  "species": 123,
+  "matrix_markers": 30,
+  "metal_markers": 14,
+  "tested_pairs": 420,
+  "globally_testable_pairs": 224,
+  "conditionally_testable_pairs": 93,
+  "significant_global_fdr05": 116,
+  "significant_conditional_fdr05": 0,
+  "permutations": 9999,
+  "seed": 20261026,
+  "method": "Fisher exact test and species-conditioned hypergeometric Monte Carlo test",
+  "multiple_testing": "Benjamini-Hochberg, separately by test family"
+}

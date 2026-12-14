@@ -1,6 +1,4 @@
-# From bacterial biofilms to plant-assisted metal remediation
-
-## Assessing genomic predictors of extracellular matrix formation and metal biosorption in Bacillus
+# Comparative genomics of extracellular matrix and metal homeostasis systems in *Bacillus*: Relevance to metal bioremediation
 
 This repository contains the computational workflow, analytical scripts, selected derived datasets, and manuscript figures and tables associated with a comparative genomic investigation of extracellular matrix formation and metal-related functions in Bacillus and related taxa.
 
@@ -184,3 +182,79 @@ demonstrated biological function.
 
 The analyses do not establish validated genomic prediction
 of metal biosorption phenotypes.
+
+## Manuscript revision — Version 1.1.0
+
+This release extends version 1.0.0 with additional analyses,
+supplementary datasets, and documentation prepared during
+peer review. The original analytical workflow and genomic
+cohort are preserved.
+
+### Additional analyses
+
+- Sequence identity sensitivity analysis (30% and 50%).
+- Global association effect sizes and confidence intervals.
+- Informative sample sizes for species-conditioned tests.
+- Species-level marker variability.
+- Taxonomic nomenclature verification.
+- Reference protein annotations and bibliographic evidence.
+- Descriptive statistics of retained sequence alignments.
+- Enlarged supplementary functional distribution heatmap.
+
+### Supplementary material
+
+The supplementary material added or updated during peer
+review is available in `results/supplementary/`.
+
+| Manuscript item | File |
+|---|---|
+| Figure S1 | Figure_S1_functional_distribution.pdf |
+| Table S6 | Table_S6_identity_sensitivity.tsv |
+| Table S7 | Table_S7_functional_cohort_638.tsv |
+| Table S8 | Table_S8_marker_associations.tsv |
+| Table S9 | Table_S9_reference_protein_panel.tsv |
+| Table S10 | Table_S10_experimental_assay_conditions.tsv |
+
+Figure S1 is additionally available in PNG and SVG formats.
+
+### Revision scripts and analytical outputs
+
+Additional analytical scripts are identified by the
+prefixes R1 and R2 in `workflow/scripts/`.
+
+Revision-specific analytical outputs are retained in:
+
+- `results/functional/revision1/`
+- `results/functional/revision2/`
+- `results/statistics/revision1/`
+- `results/statistics/revision2/`
+- `results/taxonomy/revision1/`
+- `results/figures/revision1/`
+
+The original and intermediate supplementary datasets are
+preserved for analytical traceability.
+
+Large alignment files, raw NCBI taxonomy dumps, and cached
+UniProt API responses are excluded from public distribution.
+Reconstruction of analyses requiring these inputs depends
+on their recovery from the corresponding source resources.
+
+The revision scripts supplement the original workflow.
+They have not been integrated into a fully validated
+end-to-end Snakemake execution.
+
+Version 1.0.0 remains available as the original release.
+
+### Revision workflow documentation
+
+A script-level index of the additional analyses,
+associated output directories, and reproducibility
+limitations is available in
+[docs/revision_workflow.md](docs/revision_workflow.md).
+
+### Revision workflow documentation
+
+A script-level index of the additional analyses,
+associated output directories, and reproducibility
+limitations is available in
+[docs/revision_workflow.md](docs/revision_workflow.md).

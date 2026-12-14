@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "genomes": 638,
+  "reference_sequences": 99,
+  "annotated_accessions": 99,
+  "gene_group_labels": 53,
+  "raw_annotated_hits": 338063,
+  "filtered_annotated_hits": 47299,
+  "genomes_with_filtered_hits": 638,
+  "filter": {
+    "max_evalue": 1e-05,
+    "min_query_coverage": 0.7,
+    "min_percent_identity": 50.0
+  },
+  "interpretation": "sequence homology candidates; target counts are not validated gene copy counts",
+  "files": {
+    "group_presence.tsv": "1766b684e8e3094729049a39d391cfa8ef1de539618a1e0665f60e7de04b9ba5",
+    "all_hits.tsv": "c2397f70d11b870c9014e83e157c9a7f99200ac31efbfa876abb715e911ca2e0",
+    "gene_presence.tsv": "9dab74a6308fa89d143cf26e345b4187ca244284fa22ddad0f7d78f7c8808957",
+    "filtered_hits.tsv": "edb77c2c432a95e8a3e2566223b10c79a42dbaa225edd858822246f0a61641b7",
+    "gene_target_counts.tsv": "6b86888b0853a187860288527e572ffcff788e7b680e64a5ac0afa4b16cb2da2"
+  }
+}
